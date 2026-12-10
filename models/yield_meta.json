@@ -1,0 +1,4240 @@
+{
+ "latest_year": 2022,
+ "crops": {
+  "Arecanut": {
+   "crop_type": "Spices",
+   "typical_error_pct": 48.4,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Assam": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Goa": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Whole Year"
+    ]
+   }
+  },
+  "Arhar/Tur": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 21.4,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Assam": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chandigarh": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Gujarat": [
+     "Kharif"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Kharif",
+     "Rabi",
+     "Winter"
+    ],
+    "Karnataka": [
+     "Kharif"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif"
+    ],
+    "Manipur": [
+     "Kharif"
+    ],
+    "Meghalaya": [
+     "Kharif"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif",
+     "Rabi",
+     "Winter"
+    ],
+    "Tripura": [
+     "Kharif"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Bajra": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 25.5,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Summer"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Summer"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Summer"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif"
+    ]
+   }
+  },
+  "Banana": {
+   "crop_type": "Fruits",
+   "typical_error_pct": 14.2,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Whole Year"
+    ],
+    "Goa": [
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Rabi",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif",
+     "Rabi",
+     "Winter"
+    ],
+    "Uttar Pradesh": [
+     "Summer",
+     "Whole Year"
+    ]
+   }
+  },
+  "Barley": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 18.0,
+   "state_seasons": {
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Haryana": [
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Sikkim": [
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Black Pepper": {
+   "crop_type": "Spices",
+   "typical_error_pct": 29.3,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Goa": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ]
+   }
+  },
+  "Cashewnut": {
+   "crop_type": "Fruits",
+   "typical_error_pct": 54.2,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Goa": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Whole Year"
+    ]
+   }
+  },
+  "Castor Seed": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 35.4,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Assam": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Coriander": {
+   "crop_type": "Spices",
+   "typical_error_pct": 15.1,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Whole Year"
+    ],
+    "Odisha": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Cotton(Lint)": {
+   "crop_type": "Fiber Crops",
+   "typical_error_pct": 30.8,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Assam": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Summer"
+    ],
+    "Punjab": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tripura": [
+     "Kharif"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif"
+    ]
+   }
+  },
+  "Cowpea(Lobia)": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 25.6,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Manipur": [
+     "Kharif"
+    ],
+    "Meghalaya": [
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tripura": [
+     "Kharif"
+    ]
+   }
+  },
+  "Dry Chillies": {
+   "crop_type": "Spices",
+   "typical_error_pct": 25.3,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Arunachal Pradesh": [
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Rabi",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Autumn",
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Garlic": {
+   "crop_type": "Spices",
+   "typical_error_pct": 13.0,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Whole Year"
+    ],
+    "Odisha": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Kharif"
+    ]
+   }
+  },
+  "Ginger": {
+   "crop_type": "Spices",
+   "typical_error_pct": 21.5,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Arunachal Pradesh": [
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Kharif",
+     "Summer",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif"
+    ],
+    "Puducherry": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Kharif"
+    ]
+   }
+  },
+  "Gram": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 19.5,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Rabi"
+    ],
+    "Haryana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Manipur": [
+     "Rabi"
+    ],
+    "Meghalaya": [
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Tamil Nadu": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Rabi",
+     "Winter"
+    ],
+    "Tripura": [
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Rabi"
+    ]
+   }
+  },
+  "Groundnut": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 23.5,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Goa": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Summer"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Kerala": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Summer",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Summer"
+    ],
+    "Manipur": [
+     "Kharif"
+    ],
+    "Mizoram": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif"
+    ],
+    "Tripura": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ]
+   }
+  },
+  "Guar Seed": {
+   "crop_type": "Vegetable",
+   "typical_error_pct": 11.8,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Punjab": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ]
+   }
+  },
+  "Horse-Gram": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 17.3,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi"
+    ]
+   }
+  },
+  "Jowar": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 28.0,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Kerala": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif"
+    ],
+    "Tripura": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Autumn",
+     "Kharif",
+     "Whole Year"
+    ]
+   }
+  },
+  "Jute": {
+   "crop_type": "Fiber Crops",
+   "typical_error_pct": 16.3,
+   "state_seasons": {
+    "Assam": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Madhya Pradesh": [
+     "Kharif"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Kharif",
+     "Summer"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif"
+    ],
+    "Tripura": [
+     "Kharif"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif"
+    ]
+   }
+  },
+  "Khesari": {
+   "crop_type": "Spices",
+   "typical_error_pct": 20.5,
+   "state_seasons": {
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Tripura": [
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi"
+    ]
+   }
+  },
+  "Linseed": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 15.8,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Rabi"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Telangana": [
+     "Rabi"
+    ],
+    "Tripura": [
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Maize": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 22.6,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Assam": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Bihar": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Chandigarh": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Summer",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Kharif",
+     "Rabi"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Sikkim": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif",
+     "Rabi",
+     "Winter"
+    ],
+    "Tripura": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "West Bengal": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ]
+   }
+  },
+  "Masoor": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 20.9,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Rabi"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chandigarh": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Haryana": [
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Rabi"
+    ],
+    "Meghalaya": [
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Tamil Nadu": [
+     "Kharif"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tripura": [
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Rabi"
+    ]
+   }
+  },
+  "Mesta": {
+   "crop_type": "Fiber Crops",
+   "typical_error_pct": 29.0,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Assam": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tripura": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif"
+    ]
+   }
+  },
+  "Moong(Green Gram)": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 29.0,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Summer"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Kharif",
+     "Summer"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Summer"
+    ],
+    "Manipur": [
+     "Kharif"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Punjab": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tripura": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ]
+   }
+  },
+  "Moth": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 34.8,
+   "state_seasons": {
+    "Gujarat": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi"
+    ]
+   }
+  },
+  "Niger Seed": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 29.5,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Assam": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif",
+     "Rabi",
+     "Winter"
+    ],
+    "Telangana": [
+     "Kharif"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif",
+     "Rabi",
+     "Winter"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Onion": {
+   "crop_type": "Vegetable",
+   "typical_error_pct": 18.1,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Chandigarh": [
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Rabi",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Mizoram": [
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ]
+   }
+  },
+  "Other Cereals": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 28.9,
+   "state_seasons": {
+    "Gujarat": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Kerala": [
+     "Kharif"
+    ],
+    "Ladakh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Puducherry": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Sikkim": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi"
+    ]
+   }
+  },
+  "Other Kharif Pulses": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 24.0,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Kharif"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Goa": [
+     "Kharif"
+    ],
+    "Gujarat": [
+     "Kharif"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif"
+    ],
+    "Kerala": [
+     "Kharif"
+    ],
+    "Madhya Pradesh": [
+     "Kharif"
+    ],
+    "Maharashtra": [
+     "Kharif"
+    ],
+    "Manipur": [
+     "Kharif"
+    ],
+    "Mizoram": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Sikkim": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Telangana": [
+     "Kharif"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif"
+    ],
+    "Tripura": [
+     "Kharif"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif"
+    ]
+   }
+  },
+  "Other Oilseeds": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 39.0,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Goa": [
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Manipur": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Sikkim": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tripura": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi"
+    ]
+   }
+  },
+  "Other Rabi Pulses": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 29.9,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Rabi"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Goa": [
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Rabi"
+    ],
+    "Haryana": [
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Rabi"
+    ],
+    "Kerala": [
+     "Rabi"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Manipur": [
+     "Rabi"
+    ],
+    "Meghalaya": [
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi"
+    ],
+    "Puducherry": [
+     "Rabi",
+     "Summer"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Sikkim": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Rabi"
+    ],
+    "Telangana": [
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Rabi"
+    ],
+    "Tripura": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Rabi"
+    ]
+   }
+  },
+  "Peas & Beans (Pulses)": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 23.1,
+   "state_seasons": {
+    "Arunachal Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Haryana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Ladakh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Tripura": [
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Rabi"
+    ]
+   }
+  },
+  "Potato": {
+   "crop_type": "Vegetable",
+   "typical_error_pct": 16.7,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Arunachal Pradesh": [
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Kharif",
+     "Rabi",
+     "Whole Year",
+     "Winter"
+    ],
+    "Chandigarh": [
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Rabi",
+     "Whole Year",
+     "Winter"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Ladakh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Rabi",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Rabi",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Odisha": [
+     "Whole Year",
+     "Winter"
+    ],
+    "Rajasthan": [
+     "Whole Year"
+    ],
+    "Sikkim": [
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Tripura": [
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Rabi",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ]
+   }
+  },
+  "Ragi": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 24.9,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Bihar": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Goa": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Autumn",
+     "Kharif",
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Kerala": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Summer"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Autumn",
+     "Kharif",
+     "Rabi"
+    ]
+   }
+  },
+  "Rapeseed &Mustard": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 22.4,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Rabi"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chandigarh": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Rabi"
+    ],
+    "Haryana": [
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Rabi"
+    ],
+    "Manipur": [
+     "Rabi",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi",
+     "Winter"
+    ],
+    "Puducherry": [
+     "Rabi"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Sikkim": [
+     "Rabi"
+    ],
+    "Tamil Nadu": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif",
+     "Rabi",
+     "Winter"
+    ],
+    "Tripura": [
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Rice": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 15.1,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Autumn",
+     "Kharif"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Assam": [
+     "Autumn",
+     "Summer",
+     "Winter"
+    ],
+    "Bihar": [
+     "Autumn",
+     "Kharif",
+     "Summer",
+     "Winter"
+    ],
+    "Chandigarh": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Goa": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Summer",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Kerala": [
+     "Autumn",
+     "Summer",
+     "Winter"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Summer",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Summer"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Kharif",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Mizoram": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif",
+     "Summer",
+     "Winter"
+    ],
+    "Puducherry": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Sikkim": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Autumn",
+     "Kharif",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tripura": [
+     "Autumn",
+     "Kharif",
+     "Summer",
+     "Winter"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Summer"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "West Bengal": [
+     "Autumn",
+     "Summer",
+     "Winter"
+    ]
+   }
+  },
+  "Safflower": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 24.0,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Bihar": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Sannhamp": {
+   "crop_type": "Fiber Crops",
+   "typical_error_pct": 40.6,
+   "state_seasons": {
+    "Bihar": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Odisha": [
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif",
+     "Winter"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Sesamum": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 32.1,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Summer"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Assam": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Summer",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif"
+    ],
+    "Kerala": [
+     "Kharif",
+     "Whole Year",
+     "Winter"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Kharif",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Winter"
+    ],
+    "Tripura": [
+     "Kharif"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Autumn",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ]
+   }
+  },
+  "Small Millets": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 24.4,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Assam": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif"
+    ],
+    "Kerala": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Ladakh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif"
+    ],
+    "Puducherry": [
+     "Kharif"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Sikkim": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif"
+    ],
+    "Tripura": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Summer"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ]
+   }
+  },
+  "Soyabean": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 25.0,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif"
+    ],
+    "Gujarat": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jharkhand": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Summer"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Kharif",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Kharif"
+    ],
+    "Mizoram": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Sikkim": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tripura": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Kharif"
+    ],
+    "Uttarakhand": [
+     "Kharif"
+    ],
+    "West Bengal": [
+     "Kharif"
+    ]
+   }
+  },
+  "Sugarcane": {
+   "crop_type": "Sugar",
+   "typical_error_pct": 13.3,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Autumn",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Arunachal Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Assam": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Goa": [
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Rabi",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Whole Year"
+    ],
+    "Mizoram": [
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Odisha": [
+     "Whole Year",
+     "Winter"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Punjab": [
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Rabi",
+     "Winter"
+    ],
+    "Tripura": [
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Whole Year"
+    ]
+   }
+  },
+  "Sunflower": {
+   "crop_type": "Oilseeds",
+   "typical_error_pct": 23.7,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif"
+    ],
+    "Bihar": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Summer",
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Mizoram": [
+     "Kharif"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Odisha": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Whole Year"
+    ]
+   }
+  },
+  "Sweet Potato": {
+   "crop_type": "Vegetable",
+   "typical_error_pct": 10.4,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Whole Year"
+    ],
+    "Goa": [
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Rabi",
+     "Whole Year",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ]
+   }
+  },
+  "Tapioca": {
+   "crop_type": "Vegetable",
+   "typical_error_pct": 14.8,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Whole Year"
+    ]
+   }
+  },
+  "Tobacco": {
+   "crop_type": "Drugs And Narcotics",
+   "typical_error_pct": 18.8,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Whole Year"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jharkhand": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Odisha": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Rajasthan": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Whole Year"
+    ]
+   }
+  },
+  "Turmeric": {
+   "crop_type": "Spices",
+   "typical_error_pct": 23.8,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Arunachal Pradesh": [
+     "Whole Year"
+    ],
+    "Assam": [
+     "Whole Year"
+    ],
+    "Bihar": [
+     "Whole Year"
+    ],
+    "Chhattisgarh": [
+     "Whole Year"
+    ],
+    "Haryana": [
+     "Whole Year"
+    ],
+    "Himachal Pradesh": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Whole Year"
+    ],
+    "Kerala": [
+     "Whole Year"
+    ],
+    "Madhya Pradesh": [
+     "Whole Year"
+    ],
+    "Manipur": [
+     "Autumn",
+     "Summer",
+     "Whole Year",
+     "Winter"
+    ],
+    "Meghalaya": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Nagaland": [
+     "Kharif"
+    ],
+    "Odisha": [
+     "Kharif",
+     "Whole Year"
+    ],
+    "Puducherry": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Whole Year"
+    ],
+    "Tamil Nadu": [
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttar Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Uttarakhand": [
+     "Whole Year"
+    ],
+    "West Bengal": [
+     "Whole Year"
+    ]
+   }
+  },
+  "Urad": {
+   "crop_type": "Pulses",
+   "typical_error_pct": 21.0,
+   "state_seasons": {
+    "Andaman And Nicobar Islands": [
+     "Rabi"
+    ],
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Kharif"
+    ],
+    "Chandigarh": [
+     "Kharif"
+    ],
+    "Chhattisgarh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Kharif",
+     "Summer"
+    ],
+    "Haryana": [
+     "Kharif"
+    ],
+    "Himachal Pradesh": [
+     "Kharif"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Autumn",
+     "Kharif"
+    ],
+    "Karnataka": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Madhya Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Maharashtra": [
+     "Kharif",
+     "Summer"
+    ],
+    "Manipur": [
+     "Kharif"
+    ],
+    "Mizoram": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Odisha": [
+     "Autumn",
+     "Kharif",
+     "Rabi",
+     "Summer",
+     "Winter"
+    ],
+    "Puducherry": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Punjab": [
+     "Kharif"
+    ],
+    "Rajasthan": [
+     "Kharif"
+    ],
+    "Sikkim": [
+     "Kharif"
+    ],
+    "Tamil Nadu": [
+     "Kharif",
+     "Rabi",
+     "Whole Year"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Kharif"
+    ],
+    "Tripura": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "Uttarakhand": [
+     "Kharif",
+     "Rabi",
+     "Summer"
+    ],
+    "West Bengal": [
+     "Kharif",
+     "Rabi"
+    ]
+   }
+  },
+  "Wheat": {
+   "crop_type": "Cereals",
+   "typical_error_pct": 15.1,
+   "state_seasons": {
+    "Andhra Pradesh": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Arunachal Pradesh": [
+     "Rabi"
+    ],
+    "Assam": [
+     "Rabi"
+    ],
+    "Bihar": [
+     "Rabi"
+    ],
+    "Chandigarh": [
+     "Rabi"
+    ],
+    "Chhattisgarh": [
+     "Rabi"
+    ],
+    "Gujarat": [
+     "Rabi"
+    ],
+    "Haryana": [
+     "Rabi"
+    ],
+    "Himachal Pradesh": [
+     "Rabi"
+    ],
+    "Jammu And Kashmir": [
+     "Kharif",
+     "Rabi"
+    ],
+    "Jharkhand": [
+     "Rabi",
+     "Winter"
+    ],
+    "Karnataka": [
+     "Rabi"
+    ],
+    "Ladakh": [
+     "Rabi"
+    ],
+    "Madhya Pradesh": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Maharashtra": [
+     "Rabi"
+    ],
+    "Manipur": [
+     "Rabi",
+     "Whole Year"
+    ],
+    "Meghalaya": [
+     "Rabi"
+    ],
+    "Mizoram": [
+     "Rabi"
+    ],
+    "Nagaland": [
+     "Rabi"
+    ],
+    "Odisha": [
+     "Rabi",
+     "Summer"
+    ],
+    "Punjab": [
+     "Rabi"
+    ],
+    "Rajasthan": [
+     "Rabi"
+    ],
+    "Sikkim": [
+     "Rabi"
+    ],
+    "Tamil Nadu": [
+     "Rabi"
+    ],
+    "Telangana": [
+     "Kharif",
+     "Rabi"
+    ],
+    "The Dadra And Nagar Haveli And Daman And Diu": [
+     "Rabi",
+     "Winter"
+    ],
+    "Tripura": [
+     "Rabi"
+    ],
+    "Uttar Pradesh": [
+     "Rabi"
+    ],
+    "Uttarakhand": [
+     "Rabi"
+    ],
+    "West Bengal": [
+     "Rabi"
+    ]
+   }
+  }
+ }
+}

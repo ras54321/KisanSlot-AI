@@ -22,9 +22,16 @@ with col2:
 
 if st.button("Recommend Crop"):
     results = recommend_crop(N, P, K, temperature, humidity, ph, rainfall)
-
     best = results[0]
-    st.success(f"Best match: **{best['crop'].title()}** ({best['confidence']}% confidence)")
+
+    if best["confidence"] >= 60:
+        st.success(f"Best match: **{best['crop'].title()}** ({best['confidence']}% confidence)")
+    else:
+        st.warning(
+            f"Low confidence: the closest match is **{best['crop'].title()}** "
+            f"({best['confidence']}%). Your inputs don't clearly fit one crop, "
+            "so double-check them or ask a local agriculture officer."
+        )
 
     info = CROP_INFO.get(best["crop"])
     if info:
@@ -34,3 +41,8 @@ if st.button("Recommend Crop"):
     for r in results:
         st.write(f"{r['crop'].title()}: {r['confidence']}%")
         st.progress(r["confidence"] / 100)
+
+    st.caption(
+        "Confidence is the model's score, not a guarantee. "
+        "This tool supports decisions and does not replace local agricultural advice."
+    )

@@ -62,7 +62,12 @@ with tab_harvest:
     states = available_states(crop)
     state = st.selectbox("State", states,
                          index=states.index("West Bengal") if "West Bengal" in states else 0)
-    season = st.selectbox("Season", available_seasons(crop, state))
+    seasons = available_seasons(crop, state)
+    preferred = next((s for s in ["Kharif", "Whole Year", "Winter"] if s in seasons), seasons[0])
+    season = st.selectbox("Season", seasons, index=seasons.index(preferred))
+    if crop == "Rice" and {"Autumn", "Winter", "Summer"} & set(seasons):
+        st.caption("In eastern states, rice seasons are recorded as Autumn (Aus), "
+                   "Winter (Aman) and Summer (Boro).")
     area = st.number_input("Area (hectares)", min_value=0.1, value=10.0, step=1.0)
 
     if st.button("Estimate harvest"):

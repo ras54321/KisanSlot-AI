@@ -1,13 +1,13 @@
 # src/ml_engine.py
 import pandas as pd
 import joblib
+import os
 from src.crop_mapping import CROP_MAPPING
 
-DEFAULT_SOIL = {"N": 50, "P": 53, "K": 48, "ph": 6.5}
-
-crop_model = joblib.load("models/crop_model.pkl")
-yield_model = joblib.load("models/yield_model.pkl")
-
+# This ensures Render finds the models no matter what folder it runs from
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+crop_model = joblib.load(os.path.join(BASE_DIR, "models", "crop_model.pkl"))
+yield_model = joblib.load(os.path.join(BASE_DIR, "models", "yield_model.pkl"))
 def get_highest_yield_crop(weather, state_name, farmer_crop=None):
     # 1. Create DataFrame with EXPLICIT column order
     X_input = pd.DataFrame([{

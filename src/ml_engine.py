@@ -1,15 +1,18 @@
-# src/ml_engine.py
 import pandas as pd
 import joblib
 import os
 from src.crop_mapping import CROP_MAPPING
 
-# This ensures Render finds the models no matter what folder it runs from
+# 1. Load models using absolute paths for Render
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 crop_model = joblib.load(os.path.join(BASE_DIR, "models", "crop_model.pkl"))
 yield_model = joblib.load(os.path.join(BASE_DIR, "models", "yield_model.pkl"))
+
+# 2. Define the Default Soil (THIS WAS MISSING)
+DEFAULT_SOIL = {"N": 50, "P": 53, "K": 48, "ph": 6.5}
+
 def get_highest_yield_crop(weather, state_name, farmer_crop=None):
-    # 1. Create DataFrame with EXPLICIT column order
+    # Create DataFrame with explicit column order for the crop model
     X_input = pd.DataFrame([{
         "N": DEFAULT_SOIL["N"],
         "P": DEFAULT_SOIL["P"],
@@ -29,12 +32,12 @@ def get_highest_yield_crop(weather, state_name, farmer_crop=None):
         mapped_name = CROP_MAPPING.get(item["crop"], item["crop"])
         
         try:
-            # 2. Create Yield DataFrame with EXPLICIT column order
+            # Create DataFrame with explicit column order for the yield model
             y_input = pd.DataFrame([{
                 "area": 10.0,
                 "year_num": 2026,
                 "crop_name": mapped_name,
-                "crop_type": "Cereal", # Default fallback
+                "crop_type": "Cereal", 
                 "season": "Kharif",
                 "state_name": state_name
             }], columns=["area", "year_num", "crop_name", "crop_type", "season", "state_name"])

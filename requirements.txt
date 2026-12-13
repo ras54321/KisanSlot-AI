@@ -3,3 +3,7 @@ numpy==1.26.4
 scikit-learn==1.2.2
 joblib
 streamlit
+requests
+folium
+streamlit-folium
+streamlit-geolocation

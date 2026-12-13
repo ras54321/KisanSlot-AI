@@ -266,8 +266,8 @@ with tab_crop:
         state_text = col3.text_input("State", key="state_input")
 
         if st.button("🔍 Search and get weather", key="search_button"):
-            if not any([village.strip(), district.strip(), state_text.strip()]):
-                st.warning("Please enter at least one location detail.")
+            if not (village.strip() or district.strip()):
+                st.warning("Please enter a village or a district. A state alone is too broad.")
             else:
                 try:
                     with st.spinner("Searching for the location..."):
